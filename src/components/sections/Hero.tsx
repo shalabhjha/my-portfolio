@@ -24,7 +24,7 @@ const socialLinks = [
   },
   {
     name: "Email",
-    href: "https://mail.google.com/mail/?view=cm&fs=1&to=sid.kushwaha04@gmail.com",
+    href: "https://mail.google.com/mail/?view=cm&fs=1&to=shalabhjha321@gmail.com",
     icon: Mail,
   },
 ];
