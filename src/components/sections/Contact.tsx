@@ -106,10 +106,10 @@ export default function Contact() {
     const form = e.currentTarget;
     const formData = new FormData(form);
 
-    formData.append(
-      "access_key",
-      "8255c0f6-6dea-47aa-8b00-0c9e4ad19161"
-    );
+   formData.append(
+  "access_key",
+  "cb75d1e4-551b-412f-a101-04b545af4b29"
+);
     formData.append(
       "from_name",
       "Shalabh Portfolio Contact Form"
