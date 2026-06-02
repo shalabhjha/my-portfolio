@@ -31,6 +31,20 @@ const projects = [
     "https://github.com/shalabhjha",
   demo: "",
 },
+
+{
+  title: "My Portfolio Website",
+  category: "Web Development",
+  description:
+    "A modern responsive personal portfolio website showcasing my skills, projects, resume, certifications, and contact information. Built with Next.js, React, TypeScript, and Tailwind CSS.",
+  technologies: ["Next.js", "React", "TypeScript", "Tailwind CSS"],
+  gradient:
+    "from-cyan-500 via-blue-500 to-indigo-600",
+  github:
+    "https://github.com/shalabhjha/my-portfolio",
+  demo:
+    "https://my-portfolio-one-lyart-69.vercel.app",
+},
   // {
   //   title: "Home Helper Hub",
   //   category: "Python Desktop App",
