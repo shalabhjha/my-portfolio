@@ -346,7 +346,7 @@ export default function Navbar() {
 
               {/* Mobile Resume Button */}
               <a
-                href="/Shalabh-resume.pdf"
+                href="/Shalabh-resume-v2.pdf"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="mt-8 inline-flex w-full items-center justify-center gap-2 rounded-xl bg-gradient-to-r from-cyan-500 to-blue-600 px-5 py-3 font-semibold text-white shadow-lg shadow-cyan-500/25"
